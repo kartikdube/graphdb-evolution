@@ -775,3 +775,40 @@ html, body {
 .btn-primary:hover {
   background: #e8bc6a;
 }
+
+/* ─── Responsive (Mobile) ────────────────────────────────── */
+@media (max-width: 768px) {
+  #app-header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px;
+    gap: 10px;
+  }
+  .header-story-title { font-size: 15px; }
+  .status-label { display: none; }
+  
+  #stepper-nav {
+    height: auto;
+    padding: 12px;
+    gap: 10px;
+    justify-content: center;
+  }
+  .stepper-label, .stepper-title-display { display: none; }
+  .stepper-track { max-width: 100%; margin: 0 auto; }
+  
+  #content-area {
+    flex-direction: column;
+  }
+  #graph-panel {
+    flex: 1;
+    min-height: 50vh;
+  }
+  #sidebar {
+    width: 100%;
+    min-width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--border);
+    flex: 1;
+    height: 50vh;
+  }
+}
