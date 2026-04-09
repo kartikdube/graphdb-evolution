@@ -1,0 +1,27 @@
+{
+  "section": 3,
+  "new_nodes": [
+    {
+      "id": "briony_lodge",
+      "name": "Briony Lodge",
+      "type": "PLACE"
+    }
+  ],
+  "new_edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "irene_adler",
+      "rel_type": "FOLLOWS",
+      "weight": 1.0,
+      "description": "Holmes tracks her"
+    },
+    {
+      "source": "irene_adler",
+      "target": "briony_lodge",
+      "rel_type": "LIVES_AT",
+      "weight": 1.0,
+      "description": "Her residence"
+    }
+  ],
+  "strengthened_edges": []
+}

@@ -1,0 +1,27 @@
+{
+  "section": 4,
+  "new_nodes": [
+    {
+      "id": "smoke_rocket",
+      "name": "Smoke Rocket",
+      "type": "OBJECT"
+    }
+  ],
+  "new_edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "irene_adler",
+      "rel_type": "DECEIVES",
+      "weight": 1.0,
+      "description": "Holmes tricks her to reveal the photo"
+    },
+    {
+      "source": "dr_watson",
+      "target": "smoke_rocket",
+      "rel_type": "THROWS",
+      "weight": 1.0,
+      "description": "Watson throws it via the window"
+    }
+  ],
+  "strengthened_edges": []
+}

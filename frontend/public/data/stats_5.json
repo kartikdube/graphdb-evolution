@@ -1,0 +1,66 @@
+{
+  "section_number": 5,
+  "section_title": "The Letter",
+  "section_excerpt": "III.  I slept at Baker Street that night, and we were engaged upon our toast and coffee in the morning when the King of Bohemia rushed into the room.  \u201cYou have really got it!\u201d he cried, grasping Sherlock Holmes by either shoulder and looking eagerly into his face.  \u201cNot yet.\u201d  \u201cBut you have hopes?\u201d",
+  "total_entities": 8,
+  "total_edges": 11,
+  "top_connected": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "degree": 7
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON",
+      "degree": 6
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON",
+      "degree": 3
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "degree": 2
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "degree": 1
+    }
+  ],
+  "new_entities": [
+    {
+      "id": "the_letter",
+      "name": "The Letter",
+      "type": "OBJECT"
+    }
+  ],
+  "new_relationships": [
+    {
+      "from": "Irene Adler",
+      "to": "The Letter",
+      "type": "WRITES",
+      "description": "Leaves it behind"
+    },
+    {
+      "from": "Sherlock Holmes",
+      "to": "King of Bohemia",
+      "type": "FAILS",
+      "description": "Cannot retrieve photo"
+    },
+    {
+      "from": "Sherlock Holmes",
+      "to": "Irene Adler",
+      "type": "OUTSMARTS",
+      "description": "She leaves him a letter"
+    }
+  ]
+}

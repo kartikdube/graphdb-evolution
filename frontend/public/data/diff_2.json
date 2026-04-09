@@ -1,0 +1,32 @@
+{
+  "section": 2,
+  "new_nodes": [
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON"
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON"
+    }
+  ],
+  "new_edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "king_of_bohemia",
+      "rel_type": "HIRES",
+      "weight": 1.0,
+      "description": "King asks Holmes for help"
+    },
+    {
+      "source": "king_of_bohemia",
+      "target": "irene_adler",
+      "rel_type": "FEARS",
+      "weight": 1.0,
+      "description": "King fears she will ruin him"
+    }
+  ],
+  "strengthened_edges": []
+}

@@ -1,0 +1,37 @@
+{
+  "section": 1,
+  "new_nodes": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON"
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON"
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE"
+    }
+  ],
+  "new_edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "baker_street",
+      "rel_type": "LIVES_AT",
+      "weight": 1.0,
+      "description": "Holmes resides here"
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "dr_watson",
+      "rel_type": "VISITS",
+      "weight": 1.0,
+      "description": "Watson drops by Baker Street"
+    }
+  ],
+  "strengthened_edges": []
+}
