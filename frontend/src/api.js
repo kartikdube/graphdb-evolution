@@ -3,7 +3,7 @@
  */
 
 async function apiFetch(path, options = {}) {
-  const res = await fetch(`/data/${path}`, options);
+  const res = await fetch(`${import.meta.env.BASE_URL}data/${path}`, options);
   if (!res.ok) {
     const err = await res.text();
     throw new Error(`Static API ${path} → ${res.status}: ${err}`);
