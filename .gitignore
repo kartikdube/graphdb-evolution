@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+__pycache__/
+.env
+neo4j_data/
+neo4j_logs/
+.DS_Store

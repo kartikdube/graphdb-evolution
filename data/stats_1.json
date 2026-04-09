@@ -1,0 +1,58 @@
+{
+  "section_number": 1,
+  "section_title": "Watson Visits Holmes",
+  "section_excerpt": "I. A SCANDAL IN BOHEMIA   I.  To Sherlock Holmes she is always _the_ woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particula",
+  "total_entities": 3,
+  "total_edges": 2,
+  "top_connected": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "degree": 2
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "degree": 1
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "degree": 1
+    }
+  ],
+  "new_entities": [
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE"
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON"
+    },
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON"
+    }
+  ],
+  "new_relationships": [
+    {
+      "from": "Sherlock Holmes",
+      "to": "Baker Street",
+      "type": "LIVES_AT",
+      "description": "Holmes resides here"
+    },
+    {
+      "from": "Sherlock Holmes",
+      "to": "Dr. Watson",
+      "type": "VISITS",
+      "description": "Watson drops by Baker Street"
+    }
+  ]
+}

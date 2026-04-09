@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "first_seen_section": 1
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON",
+      "first_seen_section": 2
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "first_seen_section": 1
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "first_seen_section": 1
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON",
+      "first_seen_section": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "king_of_bohemia",
+      "rel_type": "HIRES",
+      "weight": 1.0,
+      "first_seen_section": 2,
+      "description": "King asks Holmes for help",
+      "sections": [
+        2
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "baker_street",
+      "rel_type": "LIVES_AT",
+      "weight": 1.0,
+      "first_seen_section": 1,
+      "description": "Holmes resides here",
+      "sections": [
+        1
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "dr_watson",
+      "rel_type": "VISITS",
+      "weight": 1.0,
+      "first_seen_section": 1,
+      "description": "Watson drops by Baker Street",
+      "sections": [
+        1
+      ]
+    },
+    {
+      "source": "king_of_bohemia",
+      "target": "irene_adler",
+      "rel_type": "FEARS",
+      "weight": 1.0,
+      "first_seen_section": 2,
+      "description": "King fears she will ruin him",
+      "sections": [
+        2
+      ]
+    }
+  ]
+}

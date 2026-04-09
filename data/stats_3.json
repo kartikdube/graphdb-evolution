@@ -1,0 +1,60 @@
+{
+  "section_number": 3,
+  "section_title": "Holmes in Disguise",
+  "section_excerpt": "II.  At three o\u2019clock precisely I was at Baker Street, but Holmes had not yet returned. The landlady informed me that he had left the house shortly after eight o\u2019clock in the morning. I sat down beside the fire, however, with the intention of awaiting him, however long he might be. I was already dee",
+  "total_entities": 6,
+  "total_edges": 6,
+  "top_connected": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "degree": 4
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON",
+      "degree": 3
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON",
+      "degree": 2
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "degree": 1
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "degree": 1
+    }
+  ],
+  "new_entities": [
+    {
+      "id": "briony_lodge",
+      "name": "Briony Lodge",
+      "type": "PLACE"
+    }
+  ],
+  "new_relationships": [
+    {
+      "from": "Irene Adler",
+      "to": "Briony Lodge",
+      "type": "LIVES_AT",
+      "description": "Her residence"
+    },
+    {
+      "from": "Sherlock Holmes",
+      "to": "Irene Adler",
+      "type": "FOLLOWS",
+      "description": "Holmes tracks her"
+    }
+  ]
+}

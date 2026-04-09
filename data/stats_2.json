@@ -1,0 +1,65 @@
+{
+  "section_number": 2,
+  "section_title": "The King of Bohemia",
+  "section_excerpt": "\u201cA pair, by the sound,\u201d said he. \u201cYes,\u201d he continued, glancing out of the window. \u201cA nice little brougham and a pair of beauties. A hundred and fifty guineas apiece. There\u2019s money in this case, Watson, if there is nothing else.\u201d  \u201cI think that I had better go, Holmes.\u201d  \u201cNot a bit, Doctor. Stay wher",
+  "total_entities": 5,
+  "total_edges": 4,
+  "top_connected": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "degree": 3
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON",
+      "degree": 2
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "degree": 1
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "degree": 1
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON",
+      "degree": 1
+    }
+  ],
+  "new_entities": [
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON"
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON"
+    }
+  ],
+  "new_relationships": [
+    {
+      "from": "King of Bohemia",
+      "to": "Irene Adler",
+      "type": "FEARS",
+      "description": "King fears she will ruin him"
+    },
+    {
+      "from": "Sherlock Holmes",
+      "to": "King of Bohemia",
+      "type": "HIRES",
+      "description": "King asks Holmes for help"
+    }
+  ]
+}

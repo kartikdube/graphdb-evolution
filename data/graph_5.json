@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "sherlock_holmes",
+      "name": "Sherlock Holmes",
+      "type": "PERSON",
+      "first_seen_section": 1
+    },
+    {
+      "id": "king_of_bohemia",
+      "name": "King of Bohemia",
+      "type": "PERSON",
+      "first_seen_section": 2
+    },
+    {
+      "id": "irene_adler",
+      "name": "Irene Adler",
+      "type": "PERSON",
+      "first_seen_section": 2
+    },
+    {
+      "id": "baker_street",
+      "name": "Baker Street",
+      "type": "PLACE",
+      "first_seen_section": 1
+    },
+    {
+      "id": "dr_watson",
+      "name": "Dr. Watson",
+      "type": "PERSON",
+      "first_seen_section": 1
+    },
+    {
+      "id": "smoke_rocket",
+      "name": "Smoke Rocket",
+      "type": "OBJECT",
+      "first_seen_section": 4
+    },
+    {
+      "id": "the_letter",
+      "name": "The Letter",
+      "type": "OBJECT",
+      "first_seen_section": 5
+    },
+    {
+      "id": "briony_lodge",
+      "name": "Briony Lodge",
+      "type": "PLACE",
+      "first_seen_section": 3
+    }
+  ],
+  "edges": [
+    {
+      "source": "sherlock_holmes",
+      "target": "king_of_bohemia",
+      "rel_type": "FAILS",
+      "weight": 1.0,
+      "first_seen_section": 5,
+      "description": "Cannot retrieve photo",
+      "sections": [
+        5
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "irene_adler",
+      "rel_type": "OUTSMARTS",
+      "weight": 1.0,
+      "first_seen_section": 5,
+      "description": "She leaves him a letter",
+      "sections": [
+        5
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "irene_adler",
+      "rel_type": "DECEIVES",
+      "weight": 1.0,
+      "first_seen_section": 4,
+      "description": "Holmes tricks her to reveal the photo",
+      "sections": [
+        4
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "irene_adler",
+      "rel_type": "FOLLOWS",
+      "weight": 1.0,
+      "first_seen_section": 3,
+      "description": "Holmes tracks her",
+      "sections": [
+        3
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "king_of_bohemia",
+      "rel_type": "HIRES",
+      "weight": 1.0,
+      "first_seen_section": 2,
+      "description": "King asks Holmes for help",
+      "sections": [
+        2
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "baker_street",
+      "rel_type": "LIVES_AT",
+      "weight": 1.0,
+      "first_seen_section": 1,
+      "description": "Holmes resides here",
+      "sections": [
+        1
+      ]
+    },
+    {
+      "source": "sherlock_holmes",
+      "target": "dr_watson",
+      "rel_type": "VISITS",
+      "weight": 1.0,
+      "first_seen_section": 1,
+      "description": "Watson drops by Baker Street",
+      "sections": [
+        1
+      ]
+    },
+    {
+      "source": "dr_watson",
+      "target": "smoke_rocket",
+      "rel_type": "THROWS",
+      "weight": 1.0,
+      "first_seen_section": 4,
+      "description": "Watson throws it via the window",
+      "sections": [
+        4
+      ]
+    },
+    {
+      "source": "king_of_bohemia",
+      "target": "irene_adler",
+      "rel_type": "FEARS",
+      "weight": 1.0,
+      "first_seen_section": 2,
+      "description": "King fears she will ruin him",
+      "sections": [
+        2
+      ]
+    },
+    {
+      "source": "irene_adler",
+      "target": "the_letter",
+      "rel_type": "WRITES",
+      "weight": 1.0,
+      "first_seen_section": 5,
+      "description": "Leaves it behind",
+      "sections": [
+        5
+      ]
+    },
+    {
+      "source": "irene_adler",
+      "target": "briony_lodge",
+      "rel_type": "LIVES_AT",
+      "weight": 1.0,
+      "first_seen_section": 3,
+      "description": "Her residence",
+      "sections": [
+        3
+      ]
+    }
+  ]
+}
